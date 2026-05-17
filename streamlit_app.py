@@ -21,6 +21,7 @@ def binomial(n, k):
 st.title("파스칼의 삼각형 (Pascal's Triangle)")
 
 # 기본 파스칼 삼각형
+st.write("행의 개수에 따른 파스칼의 삼각형을 살펴보자")
 n = st.number_input("행의 개수를 입력하세요:", min_value=0, max_value=20, value=5, step=1)
 
 triangle = pascal_triangle(n)
