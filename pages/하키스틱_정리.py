@@ -43,9 +43,11 @@ is_equal = sum_left == sum_right
 # 공식 표시
 formula = " + ".join([f"C({i},{r})" for i in range(r, n + 1)])
 formula_markdown = (
+    f"<div style='font-size:18px; line-height:1.4; margin-bottom:12px;'>"
     f"<strong><span style='color:#0066cc;'>{formula}</span> = "
     f"<span style='color:#d00000;'>C({n+1},{r+1})</span> = "
     f"<span style='color:#000000;'>{sum_left}</span></strong>"
+    f"</div>"
 )
 st.markdown(formula_markdown, unsafe_allow_html=True)
 
